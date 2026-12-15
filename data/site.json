@@ -1,6 +1,6 @@
 {
-  "siteTitle": "Trạm Âm nhạc số 5 – Đêm lao xao",
-  "metaDescription": "Trạm Âm nhạc số 5 – Đêm lao xao. Hành trình âm nhạc của yêu thương và thanh xuân.",
+  "siteTitle": "Trạm Âm nhạc số 5",
+  "metaDescription": "Trạm Âm nhạc - Đêm lao xao với sự tham gia của ca sĩ Phương Thanh, Nguyễn Hiếu, Minh Anh, Khánh Huyền và ban nhạc Chill Band.",
   "theme": {
     "background": "#080710",
     "panel": "#11101c",
@@ -11,7 +11,7 @@
     "maxWidth": 1200
   },
   "logo": {
-    "imageUrl": "",
+    "imageUrl": "assets/logo-main.png",
     "text": "TRẠM ÂM NHẠC",
     "tagline": "SỐ 5 · ĐÊM LAO XAO",
     "link": "#home"
@@ -45,8 +45,8 @@
   ],
   "hero": {
     "enabled": true,
-    "desktopImage": "",
-    "mobileImage": "",
+    "desktopImage": "assets/hero-image-ngang.jpg",
+    "mobileImage": "assets/hero-image-doc.jpg",
     "alt": "Trạm Âm nhạc số 5 – Đêm lao xao",
     "showButton": false,
     "buttonLabel": "Xem chi tiết",
@@ -55,14 +55,14 @@
   "programme": {
     "enabled": true,
     "id": "chuong-trinh",
-    "eyebrow": "ĐÊM LAO XAO",
-    "title": "Hành trình của yêu thương và thanh xuân",
-    "description": "Một đêm nhạc với những giai điệu Pop Ballads về tình yêu, nỗi nhớ và những miền ký ức thanh xuân.",
-    "subEyebrow": "ĐIỂM HẸN CẢM XÚC",
-    "headline": "Có những giai điệu đưa ta trở về",
-    "paragraph1": "“Đêm lao xao” là hành trình cảm xúc qua những tình khúc Pop Ballads về tình yêu, nỗi nhớ và những lời hẹn còn dang dở. Mỗi giai điệu là một lát cắt dịu dàng của ký ức, nơi người nghe tìm thấy những rung động thân quen.",
-    "paragraph2": "Với sự góp mặt của ca sĩ Phương Thanh cùng các nghệ sĩ, ban nhạc, chương trình kết nối những cảm xúc đẹp của tình yêu và thanh xuân.",
-    "videoTitle": "Trailer chương trình",
+    "eyebrow": "TRẠM ÂM NHẠC SỐ 5",
+    "title": "ĐÊM LAO XAO",
+    "description": "với sự tham gia của ca sĩ Phương Thanh, Nguyễn Hiếu, Minh Anh, Khánh Huyền và ban nhạc Chill Band.",
+    "subEyebrow": "Trạm Âm nhạc số 5 ",
+    "headline": "ĐÊM LAO XAO",
+    "paragraph1": "là hành trình cảm xúc đan xen giữa những khoảng lặng dịu dàng và những phút giây thăng hoa, bùng nổ trong âm nhạc. Nếu những bản Pop Ballad nhẹ nhàng, sâu lắng đưa khán giả chạm đến những rung động của tình yêu, những nỗi niềm bâng khuâng, thương nhớ, thì những ca khúc từng làm nên dấu ấn của một thời thanh xuân qua giọng hát đầy nội lực và cá tính của ca sĩ Phương Thanh sẽ đánh thức bao miền ký ức, để khán giả cùng hòa giọng, cùng sống lại những năm tháng tuổi trẻ đầy đam mê và nhiệt huyết. Để rồi, giữa một “Đêm lao xao”, mỗi người vừa tìm thấy cho mình một khoảng lặng riêng, vừa được cháy hết mình với những giai điệu thân quen của một thời thanh xuân rực rỡ.",
+    "paragraph2": "Phần 1: Lời hẹn của yêu thương: Phần mở đầu đưa khán giả bước vào miền cảm xúc ngọt ngào của tình yêu. Đó có thể là những lời hẹn chưa kịp nói, những rung động đầu đời hay những khoảnh khắc bình dị nhưng luôn được lưu giữ trong trái tim. Qua những giai điệu nhẹ nhàng, sâu lắng, mỗi ca khúc như một lời nhắn gửi về yêu thương, về sự đồng điệu và những cảm xúc chân thành mà đôi khi ngôn từ khó có thể diễn tả. Bởi tình yêu, dù ở bất kỳ thời điểm nào, vẫn luôn bắt đầu từ những điều giản dị nhất.\nPhần 2: Gặp lại thanh xuân: Là phần chính của Trạm âm nhạc tháng 12, với sự xuất hiện của ca sĩ Phương Thanh. Qua giọng hát khàn đặc trưng, khi da diết, khi cuộn trào và đầy nội lực, những ca khúc quen thuộc sẽ đưa khán giả trở về với một thời từng yêu, từng nhớ và từng tìm thấy câu chuyện của mình trong mỗi bài hát.",
+    "videoTitle": "Trailer Đêm âm nhạc số 5: Đêm lao xao",
     "videoDescription": "Video giới thiệu chương trình sẽ được cập nhật.",
     "youtubeUrl": ""
   },
@@ -73,14 +73,14 @@
     "description": "",
     "items": [
       {
-        "name": "",
-        "logo": "",
+        "name": "Công ty TNHH Vận tải Quốc tế Đức Phát",
+        "logo": "assets/duc-phat.webp",
         "alt": "",
         "enabled": true
       },
       {
-        "name": "",
-        "logo": "",
+        "name": "Công ty TNHH MTV Xxăng dầu Dầu khí Thanh Hóa",
+        "logo": "assets/petro.webp",
         "alt": "",
         "enabled": true
       }
@@ -97,31 +97,31 @@
       {
         "name": "Phương Thanh",
         "role": "Ca sĩ khách mời",
-        "image": "",
+        "image": "assets/phuong-thanh.jpg",
         "alt": "Phương Thanh"
       },
       {
         "name": "Nguyễn Hiếu",
         "role": "Ca sĩ",
-        "image": "",
+        "image": "assets/nguyen-hieu.jpg",
         "alt": "Nguyễn Hiếu"
       },
       {
         "name": "Minh Anh",
         "role": "Ca sĩ",
-        "image": "",
+        "image": "assets/minh-anh.jpg",
         "alt": "Minh Anh"
       },
       {
         "name": "Khánh Huyền",
         "role": "Ca sĩ",
-        "image": "",
+        "image": "assets/khanh-huyen.jpg",
         "alt": "Khánh Huyền"
       },
       {
         "name": "Chill Band",
         "role": "Ban nhạc",
-        "image": "",
+        "image": "assets/band.jpg",
         "alt": "Chill Band"
       },
       {
@@ -137,7 +137,56 @@
     "eyebrow": "PLAYLIST",
     "title": "Danh sách bài hát",
     "description": "Danh sách tiết mục sẽ được cập nhật.",
-    "items": [],
+    "items": [
+      {
+        "title": "Tháng mấy em nhớ anh"
+      },
+      {
+        "title": "Em say rồi"
+      },
+      {
+        "title": "Cho em gần anh thêm chút nữa"
+      },
+      {
+        "title": "Có khi nào rời xa"
+      },
+      {
+        "title": "Đêm trăng tình yêu"
+      },
+      {
+        "title": "Hạt mưa vương vấn"
+      },
+      {
+        "title": "Kẻ say tình 2"
+      },
+      {
+        "title": "Năm mươi năm về sau"
+      },
+      {
+        "title": "Khi giấc mơ về"
+      },
+      {
+        "title": "Một thời đã xa"
+      },
+      {
+        "title": "Chia tay trong mưa"
+      },
+      {
+        "title": "Xuân hạ thu đông 39"
+      },
+      {
+        "title": "Trống vắng"
+      },
+      {
+        "title": "Mê cung"
+      },
+      {
+        "title": "Tái sinh"
+      },
+      {
+        "title": "Đêm lao xao"
+      }
+    ],
     "linksTitle": "Theo dõi chương trình",
     "linksDescription": "Các kênh thông tin và nội dung của Báo và Phát thanh, truyền hình Thanh Hóa.",
     "socialLinks": [
@@ -167,7 +216,7 @@
     "enabled": true,
     "brandTitle": "Báo và Phát thanh, truyền hình Thanh Hóa",
     "tagline": "TRẠM ÂM NHẠC SỐ 5 – ĐÊM LAO XAO",
-    "description": "Kết nối những cảm xúc đẹp của tình yêu và thanh xuân.",
+    "description": "Lời hẹn của yêu thương",
     "copyright": "© 2026 Báo và Phát thanh, truyền hình Thanh Hóa. Bảo lưu mọi quyền."
   }
 }
