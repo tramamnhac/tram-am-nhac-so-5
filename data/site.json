@@ -74,13 +74,13 @@
     "items": [
       {
         "name": "Công ty TNHH Vận tải Quốc tế Đức Phát",
-        "logo": "assets/duc-phat.webp",
+        "logo": "assets/duc-phat-2.jpg",
         "alt": "",
         "enabled": true
       },
       {
         "name": "Công ty TNHH MTV Xxăng dầu Dầu khí Thanh Hóa",
-        "logo": "assets/petro.webp",
+        "logo": "assets/petro-2.jpg",
         "alt": "",
         "enabled": true
       }
