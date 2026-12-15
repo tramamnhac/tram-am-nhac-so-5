@@ -1,0 +1,161 @@
+media:
+  input: assets
+  output: assets
+  extensions: [jpg, jpeg, png, webp, svg]
+
+content:
+  - name: site
+    label: Cấu hình landing page
+    type: file
+    path: data/site.json
+    format: json
+    fields:
+      - { name: siteTitle, label: Tên website / tiêu đề trình duyệt, type: string, required: true }
+      - { name: metaDescription, label: Mô tả SEO, type: text }
+      - name: theme
+        label: Màu sắc và chiều rộng
+        type: object
+        fields:
+          - { name: background, label: Màu nền (HEX), type: string }
+          - { name: panel, label: Màu khối (HEX), type: string }
+          - { name: text, label: Màu chữ (HEX), type: string }
+          - { name: muted, label: Màu chữ phụ (HEX), type: string }
+          - { name: primary, label: Màu nhấn chính (HEX), type: string }
+          - { name: secondary, label: Màu nhấn phụ (HEX), type: string }
+          - { name: maxWidth, label: Chiều rộng nội dung (px), type: number }
+      - name: logo
+        label: Logo và nhận diện
+        type: object
+        fields:
+          - name: imageUrl
+            label: Logo (chọn hoặc tải ảnh lên)
+            type: image
+            options: { extensions: [png, jpg, jpeg, webp, svg], rename: safe }
+          - { name: text, label: Tên hiển thị khi không có logo, type: string }
+          - { name: tagline, label: Dòng chữ phụ, type: string }
+          - { name: link, label: Liên kết logo, type: string }
+      - name: navigation
+        label: Menu điều hướng
+        type: object
+        list: { min: 0, max: 12, collapsible: { collapsed: true, summary: "{label}" } }
+        fields:
+          - { name: label, label: Tên mục menu, type: string, required: true }
+          - { name: url, label: Đường dẫn hoặc ID section, type: string, required: true }
+          - { name: enabled, label: Hiển thị mục menu, type: boolean }
+      - name: hero
+        label: Section 1 — Hero Desktop / Mobile
+        type: object
+        fields:
+          - { name: enabled, label: Hiển thị Hero, type: boolean }
+          - name: desktopImage
+            label: Ảnh Hero Desktop (thiết kế 1920 × 840)
+            type: image
+            options: { extensions: [jpg, jpeg, png, webp], rename: safe }
+          - name: mobileImage
+            label: Ảnh Hero Mobile (thiết kế 1080 × 1350)
+            type: image
+            options: { extensions: [jpg, jpeg, png, webp], rename: safe }
+          - { name: alt, label: Mô tả ảnh Hero, type: string }
+          - { name: showButton, label: Hiển thị nút trên Hero, type: boolean }
+          - { name: buttonLabel, label: Chữ trên nút, type: string }
+          - { name: buttonUrl, label: Liên kết nút, type: string }
+      - name: programme
+        label: Section 2 — Giới thiệu / YouTube
+        type: object
+        fields:
+          - { name: enabled, label: Hiển thị section, type: boolean }
+          - { name: id, label: ID section, type: string }
+          - { name: eyebrow, label: Nhãn nhỏ phía trên, type: string }
+          - { name: title, label: Tiêu đề section, type: string }
+          - { name: description, label: Mô tả dưới tiêu đề, type: text }
+          - { name: subEyebrow, label: Nhãn nhỏ trong nội dung, type: string }
+          - { name: headline, label: Tiêu đề nội dung, type: string }
+          - { name: paragraph1, label: Đoạn nội dung 1, type: text }
+          - { name: paragraph2, label: Đoạn nội dung 2, type: text }
+          - { name: videoTitle, label: Tiêu đề video, type: string }
+          - { name: videoDescription, label: Mô tả video, type: text }
+          - { name: youtubeUrl, label: URL YouTube hoặc ID video, type: string }
+      - name: sponsors
+        label: Section 3 — Nhà tài trợ
+        type: object
+        fields:
+          - { name: enabled, label: Hiển thị section, type: boolean }
+          - { name: eyebrow, label: Nhãn nhỏ phía trên, type: string }
+          - { name: title, label: Tiêu đề section, type: string }
+          - { name: description, label: Mô tả dưới tiêu đề, type: text }
+          - name: items
+            label: Danh sách nhà tài trợ (có thể thêm/xóa/sắp xếp)
+            type: object
+            list: { min: 0, max: 30, collapsible: { collapsed: true, summary: "{name}" } }
+            fields:
+              - { name: name, label: Tên nhà tài trợ, type: string, required: true }
+              - name: logo
+                label: Logo nhà tài trợ
+                type: image
+                options: { extensions: [png, jpg, jpeg, webp, svg], rename: safe }
+              - { name: alt, label: Mô tả logo, type: string }
+              - { name: enabled, label: Hiển thị nhà tài trợ này, type: boolean }
+      - name: singers
+        label: Section 4 — Nghệ sĩ
+        type: object
+        fields:
+          - { name: enabled, label: Hiển thị section, type: boolean }
+          - { name: eyebrow, label: Nhãn nhỏ, type: string }
+          - { name: title, label: Tiêu đề section, type: string }
+          - { name: description, label: Mô tả section, type: text }
+          - { name: buttonLabel, label: Nút phía dưới danh sách, type: string }
+          - { name: buttonUrl, label: Liên kết nút, type: string }
+          - name: items
+            label: Danh sách nghệ sĩ
+            type: object
+            list: { min: 0, max: 50, collapsible: { collapsed: true, summary: "{name}" } }
+            fields:
+              - { name: name, label: Tên nghệ sĩ / nhóm nhạc, type: string, required: true }
+              - { name: role, label: Vai trò, type: string }
+              - name: image
+                label: Ảnh nghệ sĩ
+                type: image
+                options: { extensions: [jpg, jpeg, png, webp], rename: safe }
+              - { name: alt, label: Mô tả ảnh, type: string }
+              - { name: description, label: Mô tả ngắn, type: text }
+      - name: songs
+        label: Section 5 — Danh sách bài hát và liên kết
+        type: object
+        fields:
+          - { name: enabled, label: Hiển thị section, type: boolean }
+          - { name: eyebrow, label: Nhãn nhỏ, type: string }
+          - { name: title, label: Tiêu đề section, type: string }
+          - { name: description, label: Mô tả section, type: text }
+          - name: items
+            label: Danh sách bài hát (có thể thêm/xóa/sắp xếp)
+            type: object
+            list: { min: 0, max: 100, collapsible: { collapsed: true, summary: "{title}" } }
+            fields:
+              - { name: title, label: Tên bài hát, type: string, required: true }
+              - { name: performer, label: Ca sĩ trình bày, type: string }
+          - { name: linksTitle, label: Tiêu đề liên kết, type: string }
+          - { name: linksDescription, label: Mô tả liên kết, type: text }
+          - name: socialLinks
+            label: Liên kết báo điện tử và mạng xã hội
+            type: object
+            list: { min: 0, max: 30, collapsible: { collapsed: true, summary: "{label}" } }
+            fields:
+              - { name: label, label: Tên hiển thị, type: string, required: true }
+              - { name: url, label: Đường dẫn đầy đủ, type: string, required: true }
+              - { name: enabled, label: Hiển thị liên kết, type: boolean }
+      - name: footer
+        label: Footer — Chân trang
+        type: object
+        fields:
+          - { name: enabled, label: Hiển thị footer, type: boolean }
+          - { name: brandTitle, label: Tên thương hiệu, type: string }
+          - { name: tagline, label: Dòng chữ phụ, type: string }
+          - { name: description, label: Mô tả footer, type: text }
+          - { name: email, label: Email liên hệ, type: string }
+          - { name: phone, label: Điện thoại, type: string }
+          - { name: address, label: Địa chỉ, type: text }
+          - { name: copyright, label: Dòng bản quyền, type: string }
+          - { name: note, label: Ghi chú bên phải chân trang, type: string }
+settings:
+  content:
+    merge: true

@@ -1,0 +1,173 @@
+{
+  "siteTitle": "Trạm Âm nhạc số 5 – Đêm lao xao",
+  "metaDescription": "Trạm Âm nhạc số 5 – Đêm lao xao. Hành trình âm nhạc của yêu thương và thanh xuân.",
+  "theme": {
+    "background": "#080710",
+    "panel": "#11101c",
+    "text": "#f8f6ff",
+    "muted": "#b8b3c9",
+    "primary": "#ff3d8d",
+    "secondary": "#9c6bff",
+    "maxWidth": 1200
+  },
+  "logo": {
+    "imageUrl": "",
+    "text": "TRẠM ÂM NHẠC",
+    "tagline": "SỐ 5 · ĐÊM LAO XAO",
+    "link": "#home"
+  },
+  "navigation": [
+    {
+      "label": "TRANG CHỦ",
+      "url": "#home",
+      "enabled": true
+    },
+    {
+      "label": "GIỚI THIỆU",
+      "url": "#chuong-trinh",
+      "enabled": true
+    },
+    {
+      "label": "NHÀ TÀI TRỢ",
+      "url": "#nha-tai-tro",
+      "enabled": true
+    },
+    {
+      "label": "CA SĨ",
+      "url": "#ca-si",
+      "enabled": true
+    },
+    {
+      "label": "BÀI HÁT",
+      "url": "#bai-hat",
+      "enabled": true
+    }
+  ],
+  "hero": {
+    "enabled": true,
+    "desktopImage": "",
+    "mobileImage": "",
+    "alt": "Trạm Âm nhạc số 5 – Đêm lao xao",
+    "showButton": false,
+    "buttonLabel": "Xem chi tiết",
+    "buttonUrl": "#chuong-trinh"
+  },
+  "programme": {
+    "enabled": true,
+    "id": "chuong-trinh",
+    "eyebrow": "ĐÊM LAO XAO",
+    "title": "Hành trình của yêu thương và thanh xuân",
+    "description": "Một đêm nhạc với những giai điệu Pop Ballads về tình yêu, nỗi nhớ và những miền ký ức thanh xuân.",
+    "subEyebrow": "ĐIỂM HẸN CẢM XÚC",
+    "headline": "Có những giai điệu đưa ta trở về",
+    "paragraph1": "“Đêm lao xao” là hành trình cảm xúc qua những tình khúc Pop Ballads về tình yêu, nỗi nhớ và những lời hẹn còn dang dở. Mỗi giai điệu là một lát cắt dịu dàng của ký ức, nơi người nghe tìm thấy những rung động thân quen.",
+    "paragraph2": "Với sự góp mặt của ca sĩ Phương Thanh cùng các nghệ sĩ, ban nhạc, chương trình kết nối những cảm xúc đẹp của tình yêu và thanh xuân.",
+    "videoTitle": "Trailer chương trình",
+    "videoDescription": "Video giới thiệu chương trình sẽ được cập nhật.",
+    "youtubeUrl": ""
+  },
+  "sponsors": {
+    "enabled": true,
+    "eyebrow": "ĐỒNG HÀNH CÙNG CHƯƠNG TRÌNH",
+    "title": "Nhà tài trợ",
+    "description": "",
+    "items": [
+      {
+        "name": "",
+        "logo": "",
+        "alt": "",
+        "enabled": true
+      },
+      {
+        "name": "",
+        "logo": "",
+        "alt": "",
+        "enabled": true
+      }
+    ]
+  },
+  "singers": {
+    "enabled": true,
+    "eyebrow": "LINE-UP",
+    "title": "Nghệ sĩ",
+    "description": "Những nghệ sĩ đồng hành cùng Đêm lao xao.",
+    "buttonLabel": "Khám phá danh sách bài hát",
+    "buttonUrl": "#bai-hat",
+    "items": [
+      {
+        "name": "Phương Thanh",
+        "role": "Ca sĩ khách mời",
+        "image": "",
+        "alt": "Phương Thanh"
+      },
+      {
+        "name": "Nguyễn Hiếu",
+        "role": "Ca sĩ",
+        "image": "",
+        "alt": "Nguyễn Hiếu"
+      },
+      {
+        "name": "Minh Anh",
+        "role": "Ca sĩ",
+        "image": "",
+        "alt": "Minh Anh"
+      },
+      {
+        "name": "Khánh Huyền",
+        "role": "Ca sĩ",
+        "image": "",
+        "alt": "Khánh Huyền"
+      },
+      {
+        "name": "Chill Band",
+        "role": "Ban nhạc",
+        "image": "",
+        "alt": "Chill Band"
+      },
+      {
+        "name": "Lương Trang",
+        "role": "Dẫn chương trình",
+        "image": "",
+        "alt": "Lương Trang"
+      }
+    ]
+  },
+  "songs": {
+    "enabled": true,
+    "eyebrow": "PLAYLIST",
+    "title": "Danh sách bài hát",
+    "description": "Danh sách tiết mục sẽ được cập nhật.",
+    "items": [],
+    "linksTitle": "Theo dõi chương trình",
+    "linksDescription": "Các kênh thông tin và nội dung của Báo và Phát thanh, truyền hình Thanh Hóa.",
+    "socialLinks": [
+      {
+        "label": "Báo điện tử",
+        "url": "https://baothanhhoa.vn/",
+        "enabled": true
+      },
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/truyenhinhthanhhoa",
+        "enabled": true
+      },
+      {
+        "label": "TikTok",
+        "url": "https://www.tiktok.com/@truyenhinhthanhhoa.ttv",
+        "enabled": true
+      },
+      {
+        "label": "YouTube",
+        "url": "https://www.youtube.com/@daiptththanhhoa",
+        "enabled": true
+      }
+    ]
+  },
+  "footer": {
+    "enabled": true,
+    "brandTitle": "Báo và Phát thanh, truyền hình Thanh Hóa",
+    "tagline": "TRẠM ÂM NHẠC SỐ 5 – ĐÊM LAO XAO",
+    "description": "Kết nối những cảm xúc đẹp của tình yêu và thanh xuân.",
+    "copyright": "© 2026 Báo và Phát thanh, truyền hình Thanh Hóa. Bảo lưu mọi quyền."
+  }
+}
