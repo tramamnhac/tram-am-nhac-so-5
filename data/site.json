@@ -218,5 +218,29 @@
     "tagline": "TRẠM ÂM NHẠC SỐ 5 – ĐÊM LAO XAO",
     "description": "Lời hẹn của yêu thương",
     "copyright": "© 2026 Báo và Phát thanh, truyền hình Thanh Hóa. Bảo lưu mọi quyền."
+  },
+  "countdown": {
+    "enabled": true,
+    "date": "2026-12-20",
+    "time": "20:10",
+    "label": "ĐẾM NGƯỢC ĐẾN CHƯƠNG TRÌNH",
+    "note": "Hẹn gặp bạn tại Trạm Âm nhạc số 5 – Đêm lao xao.",
+    "finishedMessage": "Sự kiện đã đến thời điểm tổ chức. Hẹn gặp bạn tại chương trình!",
+    "buttonEnabled": true,
+    "buttonLabel": "Xem chi tiết",
+    "buttonUrl": "#chuong-trinh"
+  },
+  "interactions": {
+    "enabled": true
+  },
+  "seo": {
+    "title": "Trạm Âm nhạc số 5: Đêm lao xao",
+    "description": "Trạm Âm nhạc - Đêm lao xao với sự tham gia của ca sĩ Phương Thanh, Nguyễn Hiếu, Minh Anh, Khánh Huyền và ban nhạc Chill Band.",
+    "thumbnail": "assets/thumbnail-social.jpg",
+    "canonical": "https://tramamnhac.github.io/tram-am-nhac-so-5/",
+    "keywords": "Trạm Âm nhạc, Đêm lao xao, Phương Thanh, Thanh Hóa",
+    "siteName": "Trạm Âm nhạc",
+    "ogTitle": "Trạm Âm nhạc số 5: Đêm lao xao",
+    "ogDescription": "Trạm Âm nhạc - Đêm lao xao với sự tham gia của ca sĩ Phương Thanh, Nguyễn Hiếu, Minh Anh, Khánh Huyền và ban nhạc Chill Band."
   }
 }

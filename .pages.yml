@@ -42,6 +42,39 @@ content:
           - { name: label, label: Tên mục menu, type: string, required: true }
           - { name: url, label: Đường dẫn hoặc ID section, type: string, required: true }
           - { name: enabled, label: Hiển thị mục menu, type: boolean }
+      - name: countdown
+        label: Bộ đếm ngược và nút điều hướng
+        type: object
+        fields:
+          - { name: enabled, label: Hiển thị bộ đếm, type: boolean }
+          - { name: date, label: Ngày tổ chức (YYYY-MM-DD), type: string }
+          - { name: time, label: Giờ tổ chức (HH:MM), type: string }
+          - { name: label, label: Tiêu đề bộ đếm, type: string }
+          - { name: note, label: Dòng thông báo dưới bộ đếm, type: string }
+          - { name: finishedMessage, label: Thông báo khi hết giờ, type: text }
+          - { name: buttonEnabled, label: Hiển thị nút điều hướng, type: boolean }
+          - { name: buttonLabel, label: Chữ trên nút, type: string }
+          - { name: buttonUrl, label: Liên kết đích, type: string }
+      - name: seo
+        label: SEO & Chia sẻ mạng xã hội
+        type: object
+        fields:
+          - { name: title, label: Tiêu đề SEO (Google), type: string }
+          - { name: description, label: Mô tả SEO (Google), type: text }
+          - name: thumbnail
+            label: Ảnh thumbnail chia sẻ (khuyến nghị 1200 × 630 px)
+            type: image
+            options: { extensions: [jpg, jpeg, png, webp], rename: safe }
+          - { name: canonical, label: URL chuẩn Canonical, type: string }
+          - { name: keywords, label: Từ khóa SEO, type: string }
+          - { name: siteName, label: Tên website khi chia sẻ, type: string }
+          - { name: ogTitle, label: Tiêu đề chia sẻ Facebook / Zalo, type: string }
+          - { name: ogDescription, label: Mô tả chia sẻ Facebook / Zalo, type: text }
+      - name: interactions
+        label: Hiệu ứng tương tác
+        type: object
+        fields:
+          - { name: enabled, label: Bật hiệu ứng khi rê chuột, type: boolean }
       - name: hero
         label: Section 1 — Hero Desktop / Mobile
         type: object

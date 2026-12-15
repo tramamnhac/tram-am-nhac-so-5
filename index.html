@@ -4,16 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#080710">
-<meta name="description" content="Trạm Âm nhạc số 5 – Đêm lao xao">
+<meta name="description" content="Trạm Âm nhạc số 5 – Đêm lao xao với Phương Thanh, Nguyễn Hiếu, Minh Anh, Khánh Huyền và Chill Band.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="vi_VN">
 <meta property="og:site_name" content="Trạm Âm nhạc">
-<meta property="og:title" content="Trạm Âm nhạc số 5 – Đêm lao xao">
-<meta property="og:description" content="Hành trình của yêu thương và thanh xuân.">
-<meta property="og:image" content="">
+<meta property="og:title" content="Trạm Âm nhạc số 5: Đêm lao xao">
+<meta property="og:description" content="Đêm nhạc của yêu thương và thanh xuân với những giai điệu Pop Ballads và sự góp mặt của ca sĩ Phương Thanh.">
+<meta property="og:image" content="https://tramamnhac.github.io/tram-am-nhac-so-5/assets/hero-image-ngang.jpg">
+<meta property="og:url" content="https://tramamnhac.github.io/tram-am-nhac-so-5/">
+<meta name="keywords" content="">
+<meta name="twitter:image" content="https://tramamnhac.github.io/tram-am-nhac-so-5/assets/hero-image-ngang.jpg">
+<link rel="canonical" href="https://tramamnhac.github.io/tram-am-nhac-so-5/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Trạm Âm nhạc số 5 – Đêm lao xao">
-<meta name="twitter:description" content="Hành trình của yêu thương và thanh xuân.">
+<meta name="twitter:title" content="Trạm Âm nhạc số 5: Đêm lao xao">
+<meta name="twitter:description" content="Đêm nhạc của yêu thương và thanh xuân với những giai điệu Pop Ballads và sự góp mặt của ca sĩ Phương Thanh.">
 <title>Trạm Âm nhạc số 5 – Đêm lao xao</title>
 <style>
 :root{--bg:#080710;--panel:#11101c;--ink:#f8f6ff;--muted:#b8b3c9;--pink:#ff3d8d;--violet:#9c6bff;--line:rgba(255,255,255,.13);--max:1200px}
@@ -30,6 +34,37 @@ footer{border-top:1px solid var(--line);background:#06050b;padding:42px 0 26px}.
 @media(max-width:850px){.section{padding:64px 0}.singer-grid{gap:14px}.singer-card{min-height:220px}}
 @media(max-width:620px){.wrap{width:calc(100% - 28px)}.nav-inner{height:66px;gap:10px}.brand{font-size:.78rem}.menu-toggle{display:block}.nav-links{display:none;position:absolute;left:14px;right:14px;top:72px;padding:14px;background:#151020;border:1px solid var(--line);border-radius:16px;flex-direction:column;align-items:stretch;gap:0}.nav-links.open{display:flex}.nav-links a{padding:12px;border-bottom:1px solid rgba(255,255,255,.07)}.section{padding:60px 0}.section-heading{margin-bottom:30px}.sponsor-grid{grid-template-columns:1fr;gap:16px}.sponsor-card{padding:20px}.sponsor-logo-frame{height:170px}.singer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.singer-card{min-height:200px;aspect-ratio:3/4.5}.singer-info{left:12px;bottom:12px}.singer-info h3{font-size:1rem}.song-list{grid-template-columns:1fr;gap:10px}.song-item{padding:14px}.footer-top{flex-direction:column}.footer-links{gap:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+/* Countdown block */
+.countdown-section{position:relative;isolation:isolate;overflow:hidden;padding:54px 0 62px;text-align:center;background:radial-gradient(ellipse at 50% 0%,rgba(255,61,141,.19),transparent 58%),linear-gradient(135deg,#090713,#130d20 55%,#080710)}
+.countdown-section:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 18% 30%,rgba(156,107,255,.16),transparent 28%),radial-gradient(circle at 82% 70%,rgba(255,61,141,.13),transparent 30%)}
+.countdown-date,.countdown-clock{display:flex;justify-content:center;gap:13px;flex-wrap:wrap}
+.countdown-date{margin:0 auto 25px}
+.countdown-unit{min-width:88px;padding:11px 15px;border:1px solid rgba(255,190,115,.45);border-radius:15px;background:rgba(16,12,27,.72);box-shadow:0 10px 30px rgba(0,0,0,.18);backdrop-filter:blur(10px)}
+.countdown-unit small{display:block;color:#ffc987;font-size:.72rem;font-weight:900;letter-spacing:.15em;text-transform:uppercase}
+.countdown-unit strong{display:block;color:#fff;font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.2;font-variant-numeric:tabular-nums}
+.countdown-label{margin:0 0 12px;color:#ffd19c;font-size:.82rem;font-weight:900;letter-spacing:.19em;text-transform:uppercase}
+.countdown-clock{margin:0 auto 17px}
+.countdown-clock .countdown-unit{min-width:92px;border-color:rgba(205,139,255,.27);background:rgba(126,70,151,.20)}
+.countdown-clock .countdown-unit strong{font-size:1.8rem}
+.countdown-clock .countdown-unit small{color:#d8baff;font-weight:650;letter-spacing:.08em}
+.countdown-note{color:#e9e2f5;font-size:.92rem;margin:12px 0 23px}
+.countdown-cta{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-width:176px;padding:16px 26px;border-radius:999px;background:linear-gradient(105deg,#ff3d91,#9958f5);color:#fff;font-weight:900;box-shadow:0 12px 35px rgba(255,61,141,.22);transition:transform .3s ease,filter .3s ease,box-shadow .3s ease}
+.countdown-cta:hover{transform:translateY(-4px);filter:brightness(1.1);box-shadow:0 16px 40px rgba(255,61,141,.34)}
+/* Subtle hover interactions */
+.singer-card,.sponsor-card,.song-item{transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease,background-color .3s ease}
+.singer-card img{transition:transform .45s ease,filter .45s ease}
+.sponsor-logo{transition:transform .35s ease}
+.effects-enabled .singer-card:hover{transform:translateY(-5px);border-color:rgba(255,100,170,.65);box-shadow:0 16px 38px rgba(255,61,141,.15)}
+.effects-enabled .singer-card:hover img{transform:scale(1.045);filter:saturate(1.08) brightness(1.06)}
+.effects-enabled .sponsor-card:hover{transform:translateY(-5px);border-color:rgba(190,130,255,.65);box-shadow:0 14px 34px rgba(156,107,255,.15)}
+.effects-enabled .sponsor-card:hover .sponsor-logo{transform:scale(1.035)}
+.effects-enabled .song-item:hover{transform:translateX(5px);border-color:rgba(255,61,141,.55);background:rgba(255,61,141,.08);box-shadow:0 8px 24px rgba(255,61,141,.08)}
+.effects-enabled .song-item:hover .song-number{background:rgba(255,61,141,.28);color:#fff}
+@media(hover:none){.singer-card:hover,.sponsor-card:hover,.song-item:hover,.countdown-cta:hover{transform:none;box-shadow:none}}
+@media(max-width:620px){.countdown-section{padding:40px 0}.countdown-date,.countdown-clock{gap:8px}.countdown-unit,.countdown-clock .countdown-unit{min-width:70px;padding:9px 11px}.countdown-clock .countdown-unit strong{font-size:1.45rem}}
+@media(prefers-reduced-motion:reduce){.singer-card,.singer-card img,.sponsor-card,.sponsor-logo,.song-item,.countdown-cta{transition:none!important}}
+
 </style>
 </head>
 <body>
@@ -42,25 +77,77 @@ const safeUrl=v=>/^(https?:\/\/|\/|#|assets\/|\.\/)/i.test(String(v||''))?String
 const assetUrl=v=>{const s=String(v||'').trim();if(!s)return '';if(/^(https?:)?\/\//i.test(s)||/^data:/i.test(s))return s;return new URL(s.replace(/^\.\//,'').replace(/^\/+/,''),document.baseURI).href};
 const youtubeId=url=>{try{const u=new URL(url);if(u.hostname.includes('youtu.be'))return u.pathname.split('/').filter(Boolean)[0]||'';if(u.hostname.includes('youtube.com'))return u.searchParams.get('v')||(u.pathname.match(/\/embed\/([^/]+)/)||[])[1]||'';}catch(e){}return /^[\w-]{11}$/.test(url||'')?url:''};
 function brandMarkup(l,f){return l.imageUrl?`<img class="brand-logo" src="${esc(assetUrl(l.imageUrl))}" alt="${esc(l.text||f)}"><span>${esc(l.tagline||'')}</span>`:`<span>${esc(l.text||f)}</span><span>${esc(l.tagline||'')}</span>`}
+
+function setSeo(d){
+ const seo=d.seo||{};
+ const title=seo.title||d.siteTitle||'Trạm Âm nhạc số 5 – Đêm lao xao';
+ const description=seo.description||d.metaDescription||'';
+ const image=(seo.thumbnail||((d.hero||{}).desktopImage)||'')?new URL(assetUrl(seo.thumbnail||((d.hero||{}).desktopImage)),location.href).href:'';
+ document.title=title;
+ const set=(selector,value)=>{const el=document.querySelector(selector);if(el)el.setAttribute('content',value||'')};
+ set('meta[name="description"]',description);
+ set('meta[name="keywords"]',seo.keywords||'');
+ set('meta[property="og:title"]',seo.ogTitle||title);
+ set('meta[property="og:description"]',seo.ogDescription||description);
+ set('meta[property="og:image"]',image);
+ set('meta[property="og:url"]',seo.canonical||location.href);
+ set('meta[property="og:site_name"]',seo.siteName||'Trạm Âm nhạc');
+ set('meta[name="twitter:title"]',seo.ogTitle||title);
+ set('meta[name="twitter:description"]',seo.ogDescription||description);
+ set('meta[name="twitter:image"]',image);
+ const canonical=document.querySelector('link[rel="canonical"]');
+ if(canonical)canonical.href=seo.canonical||location.href;
+}
+function updateCountdown(cd){
+ if(cd.enabled===false)return;
+ const target=new Date((cd.date||'2026-12-20')+'T'+(cd.time||'20:10')+':00+07:00').getTime();
+ const clock=document.getElementById('countdownClock');
+ const note=document.getElementById('countdownNote');
+ if(!clock||!note||!Number.isFinite(target))return;
+ const tick=()=>{
+  const left=target-Date.now();
+  if(left<=0){clock.innerHTML='';note.textContent=cd.finishedMessage||'Sự kiện đã đến thời điểm tổ chức.';return;}
+  const vals=[[Math.floor(left/86400000),'Ngày'],[Math.floor(left%86400000/3600000),'Giờ'],[Math.floor(left%3600000/60000),'Phút'],[Math.floor(left%60000/1000),'Giây']];
+  clock.innerHTML=vals.map(v=>'<div class="countdown-unit"><strong>'+String(v[0]).padStart(2,'0')+'</strong><small>'+v[1]+'</small></div>').join('');
+ };
+ tick();
+ if(target>Date.now())setInterval(tick,1000);
+}
+
 function render(d){
  const t=d.theme||{},root=document.documentElement;
  for(const [k,v] of Object.entries({bg:t.background||'#080710',panel:t.panel||'#11101c',ink:t.text||'#f8f6ff',muted:t.muted||'#b8b3c9',pink:t.primary||'#ff3d8d',violet:t.secondary||'#9c6bff',max:(Number(t.maxWidth)||1200)+'px'}))root.style.setProperty('--'+k,v);
- document.title=d.siteTitle||'Trạm Âm nhạc số 5';
- document.querySelector('meta[name="description"]').content=d.metaDescription||'';
+ setSeo(d);
  document.querySelector('meta[name="theme-color"]').content=t.background||'#080710';
+ document.body.classList.toggle('effects-enabled',(d.interactions||{}).enabled!==false);
  const nav=(d.navigation||[]).filter(x=>x.enabled!==false),logo=d.logo||{};
  document.getElementById('brandTop').innerHTML=brandMarkup(logo,d.siteTitle);
  document.getElementById('brandTop').href=safeUrl(logo.link||'#home');
  document.getElementById('navLinks').innerHTML=nav.map(n=>`<a href="${esc(safeUrl(n.url))}">${esc(n.label)}</a>`).join('');
  const h=d.hero||{},p=d.programme||{},sp=d.sponsors||{},si=d.singers||{},so=d.songs||{},ft=d.footer||{};
  const hero=h.enabled===false?'':`<section class="hero" id="home" aria-label="${esc(d.siteTitle)}"><picture>${h.mobileImage?`<source media="(max-width: 767px)" srcset="${esc(assetUrl(h.mobileImage))}">`:''}${h.desktopImage?`<img src="${esc(assetUrl(h.desktopImage))}" alt="${esc(h.alt||d.siteTitle)}">`:`<div style="min-height:260px;display:grid;place-items:center;color:#b8b3c9">Vui lòng tải ảnh Hero Desktop và Mobile trong Pages CMS.</div>`}</picture>${h.showButton?`<a class="btn btn-primary hero-action" href="${esc(safeUrl(h.buttonUrl||'#chuong-trinh'))}">${esc(h.buttonLabel||'Xem chi tiết')} ↓</a>`:''}</section>`;
+
+ const cd=d.countdown||{};
+ const countdownSection=cd.enabled===false?'':`<section class="countdown-section" id="dem-nguoc"><div class="wrap">
+ <div class="countdown-date">
+ <div class="countdown-unit"><small>Giờ</small><strong>${esc(cd.time||'20:10')}</strong></div>
+ <div class="countdown-unit"><small>Ngày</small><strong>${esc((cd.date||'2026-12-20').slice(8,10))}</strong></div>
+ <div class="countdown-unit"><small>Tháng</small><strong>${esc((cd.date||'2026-12-20').slice(5,7))}</strong></div>
+ <div class="countdown-unit"><small>Năm</small><strong>${esc((cd.date||'2026-12-20').slice(0,4))}</strong></div></div>
+ <p class="countdown-label">${esc(cd.label||'Đếm ngược đến chương trình')}</p>
+ <div class="countdown-clock" id="countdownClock"></div>
+ <p class="countdown-note" id="countdownNote">${esc(cd.note||'Hẹn gặp bạn tại chương trình!')}</p>
+ ${cd.buttonEnabled===false?'':`<a class="countdown-cta" href="${esc(safeUrl(cd.buttonUrl||'#chuong-trinh'))}">${esc(cd.buttonLabel||'Xem chi tiết')} ↓</a>`}
+ </div></section>`;
+
  const programme=p.enabled===false?'':`<section class="section programme" id="${esc(p.id||'chuong-trinh')}"><div class="wrap"><div class="section-heading"><span class="eyebrow">${esc(p.eyebrow||'Giới thiệu')}</span><h2 class="gradient-text">${esc(p.title||'Chương trình')}</h2><p>${esc(p.description||'')}</p></div><article class="programme-card"><div class="programme-copy"><span class="eyebrow">${esc(p.subEyebrow||'')}</span><h3>${esc(p.headline||'')}</h3><p>${esc(p.paragraph1||'')}</p>${p.paragraph2?`<p>${esc(p.paragraph2)}</p>`:''}</div></article><div class="video-wrap"><div class="video-title"><h3>${esc(p.videoTitle||'Trailer chương trình')}</h3><p>${esc(p.videoDescription||'')}</p></div><div class="video-frame" id="videoFrame"><div class="video-placeholder"><div class="play-icon">▶</div><strong>Khu vực video YouTube</strong><span>Nhập URL YouTube trong Pages CMS để hiển thị.</span></div></div></div></div></section>`;
  const sponsorSection=sp.enabled===false?'':`<section class="section sponsors" id="nha-tai-tro"><div class="wrap"><div class="section-heading"><span class="eyebrow">${esc(sp.eyebrow||'Đồng hành cùng chương trình')}</span><h2 class="gradient-text">${esc(sp.title||'Nhà tài trợ')}</h2>${sp.description?`<p>${esc(sp.description)}</p>`:''}</div><div class="sponsor-grid">${(sp.items||[]).filter(x=>x.enabled!==false&&(x.logo||x.name)).map(x=>`<article class="sponsor-card"><div class="sponsor-logo-frame">${x.logo?`<img class="sponsor-logo" loading="lazy" src="${esc(assetUrl(x.logo))}" alt="${esc(x.alt||x.name||'Logo nhà tài trợ')}">`:`<span style="color:#777">Chưa tải logo</span>`}</div><h3 class="sponsor-name">${esc(x.name||'Tên nhà tài trợ')}</h3></article>`).join('')}</div></div></section>`;
  const singerSection=si.enabled===false?'':`<section class="section singers" id="ca-si"><div class="wrap"><div class="section-heading"><span class="eyebrow">${esc(si.eyebrow||'Line-up')}</span><h2 class="gradient-text">${esc(si.title||'Nghệ sĩ')}</h2><p>${esc(si.description||'')}</p></div><div class="singer-grid">${(si.items||[]).filter(x=>x.enabled!==false).map(s=>`<article class="singer-card">${s.image?`<img loading="lazy" src="${esc(assetUrl(s.image))}" alt="${esc(s.alt||s.name)}">`:`<div class="singer-empty">Ảnh nghệ sĩ sẽ được cập nhật</div>`}<div class="singer-info"><small>${esc(s.role||'Nghệ sĩ')}</small><h3>${esc(s.name||'')}</h3></div></article>`).join('')}</div>${si.buttonLabel?`<div style="text-align:center;margin-top:32px"><a class="btn" href="${esc(safeUrl(si.buttonUrl||'#bai-hat'))}" style="border:1px solid var(--line)">${esc(si.buttonLabel)} ↗</a></div>`:''}</div></section>`;
  const songItems=(so.items||[]).filter(x=>x.title||x.performer);
  const songLinks=(so.socialLinks||[]).filter(x=>x.enabled!==false&&x.label&&x.url);
  const songSection=so.enabled===false?'':`<section class="section songs" id="bai-hat"><div class="wrap"><div class="section-heading"><span class="eyebrow">${esc(so.eyebrow||'Playlist')}</span><h2 class="gradient-text">${esc(so.title||'Danh sách bài hát')}</h2><p>${esc(so.description||'')}</p></div>${songItems.length?`<div class="song-list">${songItems.map((s,i)=>`<article class="song-item"><span class="song-number">${String(i+1).padStart(2,'0')}</span><div class="song-copy"><h3>${esc(s.title||'')}</h3>${s.performer?`<p>${esc(s.performer)}</p>`:''}</div></article>`).join('')}</div>`:''}${songLinks.length?`<div class="social-links-wrap"><h3>${esc(so.linksTitle||'Theo dõi chương trình')}</h3><p>${esc(so.linksDescription||'')}</p><div class="social-links">${songLinks.map(x=>`<a class="social-link" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener noreferrer">${esc(x.label)} ↗</a>`).join('')}</div></div>`:''}</div></section>`;
- document.getElementById('siteMain').innerHTML=hero+programme+sponsorSection+singerSection+songSection;
+ document.getElementById('siteMain').innerHTML=hero+countdownSection+programme+sponsorSection+singerSection+songSection;
+ updateCountdown(cd);
  document.getElementById('siteFooter').style.display=ft.enabled===false?'none':'';
  document.getElementById('siteFooter').innerHTML=ft.enabled===false?'':`<div class="wrap"><div class="footer-top"><div class="footer-brand"><a class="brand" href="#home">${brandMarkup({imageUrl:logo.imageUrl,text:ft.brandTitle||logo.text,tagline:ft.tagline||logo.tagline},ft.brandTitle||d.siteTitle)}</a><p>${esc(ft.description||'')}</p>${ft.address?`<p>${esc(ft.address)}</p>`:''}${ft.phone?`<p>Điện thoại: ${esc(ft.phone)}</p>`:''}${ft.email?`<p>Email: ${esc(ft.email)}</p>`:''}</div><div class="footer-links">${nav.map(n=>`<a href="${esc(safeUrl(n.url))}">${esc(n.label)}</a>`).join('')}<div class="share-area"><button class="share-trigger" type="button">↗ Chia sẻ</button><div class="share-menu" hidden></div></div></div></div><div class="footer-bottom">${esc(ft.copyright||'')}</div></div>`;
  const vid=youtubeId(p.youtubeUrl||'');if(vid){document.getElementById('videoFrame').innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(vid)}" title="${esc(p.videoTitle||'Video chương trình')}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`}
