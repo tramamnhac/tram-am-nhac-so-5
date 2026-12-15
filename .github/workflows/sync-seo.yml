@@ -1,0 +1,84 @@
+name: Sync SEO metadata from Pages CMS
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/site.json"
+
+permissions:
+  contents: write
+
+jobs:
+  sync-seo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate static SEO tags
+        run: |
+          python3 - <<'PY'
+          import json, re, html
+          from pathlib import Path
+
+          data = json.loads(Path("data/site.json").read_text(encoding="utf-8"))
+          seo = data.get("seo", {})
+          title = seo.get("title") or data.get("siteTitle") or "Trạm Âm nhạc số 5 – Đêm lao xao"
+          desc = seo.get("description") or data.get("metaDescription") or ""
+          og_title = seo.get("ogTitle") or title
+          og_desc = seo.get("ogDescription") or desc
+          canonical = seo.get("canonical") or "https://tramamnhac.github.io/tram-am-nhac-so-5/"
+          image = seo.get("thumbnail") or data.get("hero", {}).get("desktopImage") or ""
+          if image and not re.match(r"^https?://", image):
+              image = "https://tramamnhac.github.io/tram-am-nhac-so-5/" + image.lstrip("/")
+          keywords = seo.get("keywords") or ""
+          site_name = seo.get("siteName") or "Trạm Âm nhạc"
+
+          def esc(v):
+              return html.escape(str(v or ""), quote=True)
+
+          path = Path("index.html")
+          source = path.read_text(encoding="utf-8")
+          replacements = {
+              ("name", "description"): f'<meta name="description" content="{esc(desc)}">',
+              ("name", "keywords"): f'<meta name="keywords" content="{esc(keywords)}">',
+              ("property", "og:title"): f'<meta property="og:title" content="{esc(og_title)}">',
+              ("property", "og:description"): f'<meta property="og:description" content="{esc(og_desc)}">',
+              ("property", "og:image"): f'<meta property="og:image" content="{esc(image)}">',
+              ("property", "og:url"): f'<meta property="og:url" content="{esc(canonical)}">',
+              ("property", "og:site_name"): f'<meta property="og:site_name" content="{esc(site_name)}">',
+              ("name", "twitter:title"): f'<meta name="twitter:title" content="{esc(og_title)}">',
+              ("name", "twitter:description"): f'<meta name="twitter:description" content="{esc(og_desc)}">',
+              ("name", "twitter:image"): f'<meta name="twitter:image" content="{esc(image)}">',
+          }
+          for (attr, value), tag in replacements.items():
+              pattern = rf'<meta\b(?=[^>]*\b{attr}=["\']{re.escape(value)}["\'])[^>]*>'
+              if re.search(pattern, source, flags=re.I):
+                  source = re.sub(pattern, lambda _: tag, source, count=1, flags=re.I)
+              else:
+                  source = source.replace("</head>", tag + "\n</head>", 1)
+
+          canonical_tag = f'<link rel="canonical" href="{esc(canonical)}">'
+          pattern = r'<link\b(?=[^>]*\brel=["\']canonical["\'])[^>]*>'
+          if re.search(pattern, source, flags=re.I):
+              source = re.sub(pattern, lambda _: canonical_tag, source, count=1, flags=re.I)
+          else:
+              source = source.replace("</head>", canonical_tag + "\n</head>", 1)
+
+          source = re.sub(r"<title>.*?</title>", "<title>" + esc(title) + "</title>", source, count=1, flags=re.I | re.S)
+          path.write_text(source, encoding="utf-8")
+          PY
+
+      - name: Commit SEO metadata
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          if ! git diff --cached --quiet; then
+            git commit -m "Sync SEO metadata from Pages CMS"
+            git push
+          fi
